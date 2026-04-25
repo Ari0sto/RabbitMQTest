@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../RabbitMQFirstProj/RabbitMQFirstProj.csproj" />
+  <Project Path="../RabbitMQThirdProj_Consumer/RabbitMQThirdProj_Consumer.csproj" />
+  <Project Path="RabbitMQSecondProj.csproj" />
+</Solution>

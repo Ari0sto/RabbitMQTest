@@ -1,0 +1,6 @@
+@RabbitMQThirdProj_Consumer_HostAddress = http://localhost:5005
+
+GET {{RabbitMQThirdProj_Consumer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

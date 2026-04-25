@@ -1,0 +1,6 @@
+@RabbitMQSecondProj_HostAddress = http://localhost:5216
+
+GET {{RabbitMQSecondProj_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
